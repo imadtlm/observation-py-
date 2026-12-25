@@ -4,6 +4,7 @@
 - Importer un classeur Excel `.xlsx`.
 - Le programme parcourt les feuilles qui correspondent au modèle examiné.
 - Les notes sont lues dans E, F et G, à partir de la ligne 9.
+- Chaque feuille reconnue est traitée comme une classe : l'application affiche ses effectifs, sa moyenne, sa médiane, ses notes extrêmes et deux graphiques de résultats.
 - La moyenne est calculée selon :
   `M = (((E + F) / 2) + (G * 2)) / 3`
 - L'observation est écrite dans la colonne H.
